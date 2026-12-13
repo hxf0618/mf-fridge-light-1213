@@ -12,7 +12,7 @@ The fridge light tells what it saw at 3 a.m.: half a birthday cake eaten standin
 python3 main.py
 ```
 
-Design note: What the fridge light saw at 3 a.m., in one line. Built for this bounty in one sitting, kept deliberately small and self-contained so the entry does exactly what the brief asks and nothing it does not.
+Design note: What the fridge light saw at 3 a.m., in one line. The light is a witness who cannot testify, so the dog taking the blame at breakfast is the punchline it has to watch in silence.
 
 ---
 
